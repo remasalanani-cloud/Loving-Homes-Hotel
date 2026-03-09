@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ هومز - فندق للحيوانات الأليفة</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="rr/لوفينغ هومز.png" alt="لوفينغ هومز" class="logo-img">
+                <span>لوفينغ هومز</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#salon" class="nav-link">الصالون والمنتجع</a></li>
+                <li><a href="#rooms" class="nav-link">الغرف</a></li>
+                <li><a href="#transport" class="nav-link">خدمة التوصيل</a></li>
+                <li><a href="#outdoor" class="nav-link">المراعي الخارجية</a></li>
+                <li><a href="#veterinary" class="nav-link">الخدمة البيطرية</a></li>
+                <li><a href="#facilities" class="nav-link">المرافق الأخرى</a></li>
+                <li><a href="#packages" class="nav-link">الحزم</a></li>
+                <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+            </ul>
+            <div class="nav-controls">
+                <div class="font-controls">
+                    <button class="font-btn" onclick="changeFontSize(100)" title="حجم خط عادي">
+                        <i class="fas fa-text-height"></i> 100%
+                    </button>
+                    <button class="font-btn" onclick="changeFontSize(150)" title="تكبير الخط">
+                        <i class="fas fa-text-height"></i> 150%
+                    </button>
+                </div>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Homepage Section -->
+    <section id="home" class="page-section active">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="logo-hero">
+                    <i class="fas fa-paw"></i>
+                    <h1>لوفينغ هومز</h1>
+                    <p class="tagline">فندق الحيوانات الأليفة المثالي</p>
+                </div>
+                <div class="welcome-message">
+                    <h2>مرحباً بكم في عالم الراحة والرفاهية لحيواناتكم الأليفة</h2>
+                    <p>نحن نقدم أفضل الخدمات والرعاية لرفاقكم الوفيين في بيئة آمنة ومريحة</p>
+                </div>
+                <div class="hotel-sounds">
+                    <button class="sound-btn" onclick="playSound('ambient')">
+                        <i class="fas fa-volume-up"></i>
+                        أصوات الفندق المريحة
+                    </button>
+                    <button class="sound-btn" onclick="playSound('nature')">
+                        <i class="fas fa-leaf"></i>
+                        أصوات الطبيعة الهادئة
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="video-container">
+                    <video autoplay muted loop playsinline>
+                        <source src="rr/لوفينغ هومز.mp4" type="video/mp4">
+                        متصفحك لا يدعم تشغيل الفيديو.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Salon and Resort Section -->
+    <section id="salon" class="page-section">
+        <div class="section-container">
+            <button class="back-btn" onclick="goHome()">
+                <i class="fas fa-arrow-right"></i>
+                العودة للصفحة الرئيسية
+            </button>
+            <h2>الصالون والمنتجع</h2>
+            <div class="salon-content">
+                <div class="salon-item">
+                    <div class="salon-image">
+                        <img src="https://i.pinimg.com/1200x/24/19/1c/24191cdef0d00d6a25e942e0c078152d.jpg" alt="Dog grooming salon">
+                    </div>
+                    <div class="salon-info">
+                        <h3>صالون الحلاقة الاحترافي</h3>
+                        <p>نقدم خدمات الحلاقة والتنظيف بأحدث التقنيات وبأيدي متخصصين</p>
+                        <ul>
+                            <li>قص وتشذيب الشعر</li>
+                            <li>تنظيف وتجميل</li>
+                            <li>استحمام بالشامبو المخصص</li>
+                            <li>تقليم الأظافر</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="resort-images">
+                    <h3>منتجعنا الفاخر</h3>
+                    <div class="resort-gallery">
+                        <img src="https://i.pinimg.com/1200x/44/f3/38/44f3389f25f8a93ba619eb73cb788c80.jpg" alt="Luxury resort area">
+                        <img src="https://i.pinimg.com/1200x/39/71/52/397152a0fdab6d31d1ffa15bd7b24112.jpg" alt="Resort relaxation area">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="page-section">
+        <div class="section-container">
+            <button class="back-btn" onclick="goHome()">
+                <i class="fas fa-arrow-right"></i>
+                العودة للصفحة الرئيسية
+            </button>
+            <h2>غرف فاخرة مجهزة</h2>
+            <div class="rooms-content">
+                <div class="room-features">
+                    <div class="feature-item">
+                        <div class="feature-image">
+                            <img src="https://i.pinimg.com/1200x/1c/fb/31/1cfb315712cdf64f8f4894dba07c5781.jpg" alt="Floor heating and cooling">
+                        </div>
+                        <div class="feature-info">
+                            <h3>تدفئة وتبريد تحت الأرضية</h3>
+                            <p>نظام تحكم حراري متقدم يضمن راحة حيوانك الأليف في جميع الفصول</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-image">
+                            <img src="https://i.pinimg.com/736x/a4/e6/d5/a4e6d5a0df1ec89436a169b101954c07.jpg" alt="Entertainment TV">
+                        </div>
+                        <div class="feature-info">
+                            <h3>تلفزيون وشاشات ترفيهية</h3>
+                            <p>شاشات حديثة مع محتوى مخصص للحيوانات الأليفة للتسلية والراحة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transport Section -->
+    <section id="transport" class="page-section">
+        <div class="section-container">
+            <button class="back-btn" onclick="goHome()">
+                <i class="fas fa-arrow-right"></i>
+                العودة للصفحة الرئيسية
+            </button>
+            <h2>خدمة التوصيل المتميزة</h2>
+            <div class="transport-content">
+                <div class="transport-info">
+                    <p>نقدم خدمة توصيل آمنة ومريحة لحيواناتكم الأليفة من وإلى الفندق</p>
+                    <div class="transport-features">
+                        <div class="transport-feature">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>من المكان</h3>
+                            <p>نستقبل حيواناتكم الأليفة من منزلكم أو أي مكان تحددونه</p>
+                        </div>
+                        <div class="transport-feature">
+                            <i class="fas fa-location-dot"></i>
+                            <h3>إلى المكان</h3>
+                            <p>نعيدهم إليكم بأمان وراحة بعد انتهاء إقامتهم</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="transport-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Outdoor Areas Section -->
+    <section id="outdoor" class="page-section">
+        <div class="section-container">
+            <button class="back-btn" onclick="goHome()">
+                <i class="fas fa-arrow-right"></i>
+                العودة للصفحة الرئيسية
+            </button>
+            <h2>مراعي خارجية آمنة</h2>
+            <div class="outdoor-content">
+                <p>مساحات خارجية واسعة وآمنة للعب والتمرين تحت إشراف كامل</p>
+                <div class="outdoor-gallery">
+                    <img src="https://i.pinimg.com/736x/13/16/cc/1316ccdf429eace77c229e86bf26105c.jpg" alt="Safe outdoor area 1">
+                    <img src="https://i.pinimg.com/736x/d2/56/6e/d2566e362b58abf445763d4fca78f2af.jpg" alt="Safe outdoor area 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Veterinary Service Section -->
+    <section id="veterinary" class="page-section">
+        <div class="section-container">
+            <button class="back-btn" onclick="goHome()">
+                <i class="fas fa-arrow-right"></i>
+                العودة للصفحة الرئيسية
+            </button>
+            <h2>خدمة بيطرية على مدار 24 ساعة</h2>
+            <div class="veterinary-content">
+                <p>فريق بيطري متخصص متوفر على مدار الساعة لتقديم الرعاية الصحية اللازمة</p>
+                <div class="veterinary-gallery">
+                    <img src="https://i.pinimg.com/736x/2c/b8/9c/2cb89ccb9ed4b31bd22699edb816509f.jpg" alt="Veterinary care 1">
+                    <img src="https://i.pinimg.com/1200x/42/1c/e3/421ce3299196032c3c99582cc37e72c8.jpg" alt="Veterinary care 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Facilities Section -->
+    <section id="facilities" class="page-section">
+        <div class="section-container">
+            <button class="back-btn" onclick="goHome()">
+                <i class="fas fa-arrow-right"></i>
+                العودة للصفحة الرئيسية
+            </button>
+            <h2>مرافق أخرى</h2>
+            <div class="facilities-grid">
+                <div class="facility-item">
+                    <img src="https://i.pinimg.com/736x/c6/84/51/c6845156593fa890d0032b23ddfe146f.jpg" alt="Pet monitoring">
+                    <h3>مراقبة الحيوانات الأليفة</h3>
+                </div>
+                <div class="facility-item">
+                    <img src="https://i.pinimg.com/1200x/a4/c4/7f/a4c47f540da176cb15792ad65aa4327c.jpg" alt="Dog walking">
+                    <h3>التمشية في الغابة</h3>
+                </div>
+                <div class="facility-item">
+                    <img src="https://i.pinimg.com/736x/d6/23/19/d62319911c036a877b6c9270c7fcf8f9.jpg" alt="Grass area">
+                    <h3>مساحة عشب خاصة</h3>
+                </div>
+                <div class="facility-item">
+                    <img src="https://i.pinimg.com/736x/45/15/04/45150483b8593a656e4f38c7376a674a.jpg" alt="Indoor playground">
+                    <h3>حظيرة لعب داخلية</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="page-section">
+        <div class="section-container">
+            <button class="back-btn" onclick="goHome()">
+                <i class="fas fa-arrow-right"></i>
+                العودة للصفحة الرئيسية
+            </button>
+            <h2>حزم مقدمة</h2>
+            <div class="packages-grid">
+                <!-- Classic Package -->
+                <div class="package-card">
+                    <h3>الحزمة الكلاسيكية</h3>
+                    <div class="package-image">
+                        
+                    </div>
+                    <ul class="package-features">
+                        <li>مشي ثلاث مرات يومياً</li>
+                        <li>ممارسة ثلاثة أنشطة يومياً</li>
+                        <li>حظيرة لعب داخلية</li>
+                        <li>منطقة استرخاء</li>
+                        <li>جلسة حلاقة وتنظيف</li>
+                    </ul>
+                </div>
+
+                <!-- Daily Package -->
+                <div class="package-card">
+                    <h3>الحزمة اليومية</h3>
+                    <div class="package-image">
+                        
+                    </div>
+                    <ul class="package-features">
+                        <li>مشي مرتين يومياً</li>
+                        <li>منطقة لعب خارجية</li>
+                        <li>مسار رشاقة</li>
+                        <li>حفر في الرمل</li>
+                    </ul>
+                </div>
+
+                <!-- Premium Package -->
+                <div class="package-card">
+                    <h3>الحزمة المميزة</h3>
+                    <div class="package-image">
+                    </div>
+                    <ul class="package-features">
+                        <li>مشي أربع مرات يومياً</li>
+                        <li>ممارسة أربعة أنشطة يومياً</li>
+                        <li>مساحة عشب خاصة</li>
+                        <li>تحديثات صورية يومية</li>
+                        <li>مكافآت حسب الاتفاق</li>
+                    </ul>
+                </div>
+
+                <!-- Custom Package -->
+                <div class="package-card">
+                    <h3>حزم مخصصة</h3>
+                    <div class="package-image">
+                      
+                    </div>
+                    <ul class="package-features">
+                        <li>للإقامات الطويلة</li>
+                        <li>للكلاب ذات المتطلبات الإضافية</li>
+                        <li>خدمات مخصصة حسب الطلب</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="custom-note">
+                <p><strong>ملاحظة:</strong> يجب على العملاء الاتصال بالشركة لترتيب أي حزمة مخصصة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="page-section">
+        <div class="section-container">
+            <button class="back-btn" onclick="goHome()">
+                <i class="fas fa-arrow-right"></i>
+                العودة للصفحة الرئيسية
+            </button>
+            <h2>اتصل بنا</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>تواصل معنا عبر وسائل التواصل الاجتماعي</h3>
+                    <p>نحن هنا لمساعدتك والإجابة على جميع استفساراتك</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>واتساب</h4>
+                                <p>+962 7XXXXXXX</p>
+                                <a href="https://wa.me/9627XXXXXXXX" target="_blank" class="contact-btn">
+                                    <i class="fab fa-whatsapp"></i>
+                                    افتح واتساب
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>المكالمات</h4>
+                                <p>+962 7XXXXXXX</p>
+                                <a href="tel:+9627XXXXXXXX" class="contact-btn">
+                                    <i class="fas fa-phone"></i>
+                                    اتصل الآن
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>انستغرام</h4>
+                                <p>@loving_homes_pet</p>
+                                <a href="https://instagram.com/loving_homes_pet" target="_blank" class="contact-btn">
+                                    <i class="fab fa-instagram"></i>
+                                    تابعنا
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>أو أرسل لنا رسالة</h3>
+                    <form onsubmit="sendMessage(event)">
+                        <div class="form-group">
+                            <label for="name">الاسم</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
